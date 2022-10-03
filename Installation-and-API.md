@@ -16,3 +16,6 @@ SPOTIFY_CLIENT_ID='my_client_id'
 SPOTIFY_CLIENT_SECRET='my_client_secret'
 SPOTIFY_REDIRECT_URI='my_callback_uri'
 ```
+
+## Spotify API
+Full documentation of the [Spotify API](https://developer.spotify.com/console/player/)
