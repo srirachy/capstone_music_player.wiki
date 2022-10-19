@@ -8,7 +8,7 @@ application and register the following callback URI:
 
 `http://localhost:PORTNUM/auth/callback`
 
-*Replace PORTNUM w/ the port the server is using.
+Replace PORTNUM w/ the port the server is using.
 
 Once you have created your app, create a file called `.env` in the `root` folder
 of the repository with your Spotify credentials:
@@ -24,7 +24,7 @@ Another `.env` is required in the `client` folder with the following  info:
 ``bash
 REACT_APP_AUTH_LOGIN=http://localhost:PORTNUM/auth/login
 ```
-*Again, replace PORTNUM w/ the port the server is using.
+Again, replace PORTNUM w/ the port the server is using.
 
 ## Spotify API
 Full documentation of the [Spotify API](https://developer.spotify.com/console/player/)
